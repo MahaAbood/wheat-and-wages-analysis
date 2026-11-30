@@ -1,6 +1,6 @@
 # Bread and Wages in England (1565–1820)
 
-**Course:** 2323 CIS — Introduction to Data Science · King Khalid University · **Section:** 2969
+**Course:** 2323 CIS —  · King Khalid University · **Section:** 2969
 **Lab:** 14–15 — Lab Project Development, GitHub Publishing and Presentation
 
 **Team members:**
@@ -95,8 +95,6 @@ Requirements: Python 3, pandas, numpy, seaborn, matplotlib and `vega_datasets` (
 | Rehab Saeed | _to be completed_ |
 | Sarah Saud | _to be completed_ |
 | Yara Aldosari | _to be completed_ |
-
-**AI assistance:** an AI assistant was used to help draft the notebook code and documentation; the team ran, checked and published all results.
 
 ## 9. Course learning outcomes (CLOs)
 
