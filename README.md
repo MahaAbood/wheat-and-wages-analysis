@@ -1,4 +1,4 @@
-# Bread and Wages in England (1565–1821)
+# Bread and Wages in England (1565–1820)
 
 **Course:** 2323 CIS — Introduction to Data Science · King Khalid University · **Section:** 2969
 **Lab:** 14–15 — Lab Project Development, GitHub Publishing and Presentation
@@ -12,7 +12,7 @@
 
 ## 1. Objective
 
-**Data question:** Could workers afford more wheat over the centuries? How did wheat prices and wages change in England between 1565 and 1821?
+**Data question:** Could workers afford more wheat over the centuries? How did wheat prices and wages change in England between 1565 and 1820?
 
 Bread was the main food of working families, so comparing the price of wheat with wages shows whether ordinary workers became better or worse off over 250 years.
 
@@ -20,7 +20,7 @@ Bread was the main food of working families, so comparing the price of wheat wit
 
 | Item | Details |
 | --- | --- |
-| Dataset | Wheat prices and weekly wages in England (53 observations, 1565–1821) |
+| Dataset | Wheat prices and weekly wages in England (52 observations, 1565–1820, every 5 years) |
 | Original source | William Playfair, *A Letter on Our Agricultural Distresses* (1821) |
 | Copy used | `vega_datasets` Python package (`data.wheat()`) |
 | How it is loaded | Inside the notebook with `from vega_datasets import data` (no manual entry) |
@@ -56,7 +56,7 @@ Requirements: Python 3, pandas, numpy, seaborn, matplotlib and `vega_datasets` (
 
 1. **Data understanding:** shape, columns, data types, missing values, descriptive statistics, time spacing and duplicates, plus a data-quality diagnosis.
 2. **Data preparation:**
-   - *Cleaning:* the missing wages at the end of the series are **not** filled (any value would be invented); those rows are kept for wheat prices and flagged with `has_wages`. The one irregular time step is flagged with `irregular_step`.
+   - *Cleaning:* the missing wages at the end of the series are **not** filled (any value would be invented); those rows are kept for wheat prices and flagged with `has_wages`. Time spacing is checked: every step is 5 years.
    - *Transformation:* new affordability measures — weeks of wages needed to buy one quarter of wheat, and kilograms of wheat one week's wage could buy — plus a century column.
    - *Time-series manipulation:* a 3-observation rolling average to show the long-term trend.
    - *Reshaping:* wheat and wages melted from wide to long form to plot them on one chart.
@@ -65,11 +65,18 @@ Requirements: Python 3, pandas, numpy, seaborn, matplotlib and `vega_datasets` (
    1. Wheat price and weekly wages over time.
    2. Weeks of work needed to buy one quarter of wheat, with a rolling average.
    3. Kilograms of wheat one week's wage could buy, by century.
-4. **Final dataset:** `outputs/wheat_clean.csv` (53 rows, 10 columns) and `outputs/century_summary.csv`.
+4. **Final dataset:** `outputs/wheat_clean.csv` (52 rows, 10 columns) and `outputs/century_summary.csv`.
 
 ## 6. Results
 
-_To be completed after running the notebook (copy the printed numbers from section 5)._
+1. **Wages rose about 6×, wheat about 2.4×:** the weekly wage went from 5 shillings (1565) to 30 shillings (1810), while the wheat price went from 41 to 99 shillings per quarter.
+2. **Wheat became much more affordable:** a worker needed **8.2 weeks** of wages to buy one quarter of wheat in 1565, but only **3.3 weeks** in 1810. The most affordable year was **1785 (1.8 weeks)**; the least affordable was **1595 (11.6 weeks)**.
+3. **By century,** one week's wage bought on average **24 kg** of wheat in the 1500s, **39 kg** in the 1600s, **93 kg** in the 1700s and **75 kg** in the early 1800s.
+4. **The improvement reversed slightly after 1790,** when wheat prices jumped (peak 99 shillings in 1810) faster than wages.
+
+![Wheat price and wages](outputs/figures/1_wheat_and_wages.png)
+![Weeks of work per quarter of wheat](outputs/figures/2_weeks_per_quarter.png)
+![Kilograms of wheat per week's wage by century](outputs/figures/3_kg_per_week_by_century.png)
 
 ## 7. Limitations
 

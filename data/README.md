@@ -18,14 +18,14 @@ If `vega_datasets` is not installed, the notebook installs it automatically (`pi
 
 | Column | Meaning | Unit |
 | --- | --- | --- |
-| year | Year of the observation | year (mostly every 5 years) |
+| year | Year of the observation | year (every 5 years) |
 | wheat | Price of wheat | shillings per quarter (8 bushels, about 217.7 kg) |
 | wages | Weekly wage of a good mechanic | shillings per week |
 
 ## Known data-quality issues
 
 - `wages` is missing for the last years of the series.
-- The time step is 5 years except for the last observation.
+- Observations are 5-year snapshots, not yearly values.
 - Prices and wages are in old British shillings, so they are compared through an affordability measure rather than converted to modern money.
 
 These are handled in the data preparation section of `notebooks/analysis.ipynb`.
