@@ -16,6 +16,8 @@ If `vega_datasets` is not installed, the notebook installs it automatically (`pi
 
 ## Columns
 
+Dataset size: 52 observations, 1565–1820, one every 5 years; wages are missing for 1815 and 1820.
+
 | Column | Meaning | Unit |
 | --- | --- | --- |
 | year | Year of the observation | year (every 5 years) |
