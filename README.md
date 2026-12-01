@@ -92,11 +92,11 @@ Requirements: Python 3, pandas, numpy, seaborn, matplotlib and `vega_datasets` (
 
 | Member | Contribution |
 | --- | --- |
-| Maha Abood | _to be completed_ |
-| Shahad Fahad | _to be completed_ |
-| Rehab Saeed | _to be completed_ |
-| Sarah Saud | _to be completed_ |
-| Yara Aldosari | _to be completed_ |
+| Maha Abood | Group leader: created the GitHub repository, uploaded the notebook and data notes,  and assigned the team tasks (Issues #1–#4). |
+| Shahad Fahad | Issue #1: ran the analysis in Colab, reviewed the data documentation against the notebook and added the dataset size. |
+| Rehab Saeed | Issue #2: checked that the notebook runs from top to bottom in Colab and added the "Open in Colab" button. |
+| Sarah Saud | Issue #4: re-ran the notebook to correct the chart title , published the outputs, replaced the chart in the outputs folder. |
+| Yara Aldosari | Issue #3: reviewed the README results against the notebook outputs and confirmed they match. |
 
 ## 9. Course learning outcomes (CLOs)
 
