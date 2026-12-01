@@ -1,5 +1,7 @@
 # Bread and Wages in England (1565–1820)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MahaAbood/wheat-and-wages-analysis/blob/main/notebooks/analysis.ipynb)
+
 **Course:** 2323 CIS —  · King Khalid University · **Section:** 2969
 **Lab:** 14–15 — Lab Project Development, GitHub Publishing and Presentation
 
