@@ -97,7 +97,6 @@ Requirements: Python 3, pandas, numpy, seaborn, matplotlib and `vega_datasets` (
 | Rehab Saeed | Issue #2: checked that the notebook runs from top to bottom in Colab and added the "Open in Colab" button. |
 | Sarah Saud | Issue #4: re-ran the notebook to correct the chart title , published the outputs, replaced the chart in the outputs folder. |
 | Yara Aldosari | Issue #3: reviewed the README results against the notebook outputs and confirmed all four results match. |
-
 ## 9. Course learning outcomes (CLOs)
 
 This project was completed for Labs 14–15 of 2323 CIS. The labs list CLOs **2.1, 2.2, 2.3, 2.4, 2.5 and 3.1** (Lab 14) and **2.3, 2.5 and 3.1** (Lab 15).
